@@ -1,6 +1,6 @@
 {
   "name": "termwrap",
-  "version": "1.1.2",
+  "version": "1.2.0",
   "description": "Wrap terminal text to a width without breaking colors or links. Hanging indents, justify/center/right, truncate with ellipsis, side-by-side columns, emoji/CJK widths, CLI. ESM + CommonJS, zero dependencies.",
   "keywords": [
     "wrap",

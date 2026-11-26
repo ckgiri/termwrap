@@ -1,0 +1,74 @@
+{
+  "name": "termwrap",
+  "version": "1.1.2",
+  "description": "Wrap terminal text to a width without breaking colors or links. Hanging indents, justify/center/right, truncate with ellipsis, side-by-side columns, emoji/CJK widths, CLI. ESM + CommonJS, zero dependencies.",
+  "keywords": [
+    "wrap",
+    "word-wrap",
+    "wrap-ansi",
+    "text",
+    "terminal",
+    "cli",
+    "ansi",
+    "color",
+    "string-width",
+    "columns",
+    "indent",
+    "hanging-indent",
+    "justify",
+    "align",
+    "truncate",
+    "ellipsis",
+    "hyperlink"
+  ],
+  "license": "MIT",
+  "author": "ckgiri",
+  "homepage": "https://github.com/ckgiri/termwrap#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ckgiri/termwrap.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ckgiri/termwrap/issues"
+  },
+  "type": "module",
+  "sideEffects": false,
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      },
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
+      }
+    },
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "termwrap": "./dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "node -e \"require('fs').rmSync('dist',{recursive:true,force:true})\" && tsup",
+    "test": "vitest run",
+    "typecheck": "tsc -p .",
+    "prepublishOnly": "npm run typecheck && npm test && npm run build"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "tsup": "^8.3.0",
+    "typescript": "^5.6.0",
+    "vitest": "^2.1.0"
+  }
+}

@@ -22,8 +22,9 @@
     "hyperlink"
   ],
   "license": "MIT",
-  "author": "ckgiri",
-  "homepage": "https://github.com/ckgiri/termwrap#readme",
+  "author": "CK Giri <ckgdev@gmail.com>",
+  "funding": "https://github.com/ckgiri/termwrap?sponsor=1",
+  "homepage": "https://github.com/ckgiri/termwrap",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/ckgiri/termwrap.git"
